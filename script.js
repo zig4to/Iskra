@@ -29,6 +29,14 @@ const APPS = [
     icon: `<path d="M9 3.5h6A1.5 1.5 0 0 1 16.5 5v.5H18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-12a2 2 0 0 1 2-2h1.5V5A1.5 1.5 0 0 1 9 3.5Z"/><path d="m8.5 12.5 2 2 4-4.5"/><path d="M8.5 18h7"/>`
   },
   {
+    id: "hisko",
+    created: "2026-12-06",
+    name: "Hiško",
+    url: "https://hisko.vercel.app/",
+    accent: ["#a78bfa", "#f472b6"],
+    icon: `<path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="m8.5 14.5 2.5 2.5 4.5-4.75"/>`
+  },
+  {
     id: "iskra",
     created: "2026-08-26T20:32",
     name: "Iskra",
